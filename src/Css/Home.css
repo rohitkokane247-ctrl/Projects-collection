@@ -1,0 +1,62 @@
+.hometop {
+  display: flex;
+  flex-direction: row;
+}
+.homeleft {
+  padding-top: 50px;
+  padding-left: 100px;
+  font-family: "Gill Sans", "Gill Sans MT", Calibri, "Trebuchet MS", sans-serif;
+  font-size: 30px;
+}
+.nm {
+  font-size: 100px;
+}
+.nm2 {
+  color: #2563eb;
+}
+.homebtn {
+  padding: 14px 30px;
+  border: none;
+  border-radius: 40px;
+  cursor: pointer;
+  transition: 0.3s;
+  font-size: 16px;
+  background: #2563eb;
+  color: #fff;
+}
+.homebtn:hover {
+  transform: translateY(-15px);
+}
+.homebottom {
+  padding-top: 40px;
+  padding-left: 200px;
+  height: 300px;
+  display: flex;
+}
+.card {
+    margin: 30px;
+  height: 100px;
+  padding: 10px;
+  width: 300px;
+  background: #fff;
+  border-radius: 20px;
+  padding: 40px;
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.301);
+  transition: 0.4s;
+}
+
+.card:hover {
+  transform: translateY(-13px);
+}
+.homeright{
+  padding-left: 250px;
+  padding-top: 40px;
+}
+.homeright img{
+  border-radius: 10px;
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.301);
+  transition: 0.3s;
+}
+.homeright img:hover{
+  transform: scale(1.02);
+}
